@@ -47,4 +47,3 @@ jobs:
       - name: Uruchomienie scenariusza Ansible
         run: |
           ansible-playbook -i ./inventory/serwery.yaml instalacja_dockernginx_strona.yaml
-          
